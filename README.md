@@ -306,6 +306,7 @@ Leetcode_Solutions/
 | [0171-excel-sheet-column-number](https://github.com/Special258/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/Special258/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Special258/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Special258/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Special258/Leetcode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Special258/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Special258/Leetcode_Solutions/tree/master/0836-rectangle-overlap) |
@@ -863,6 +864,7 @@ Leetcode_Solutions/
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Special258/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Special258/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
